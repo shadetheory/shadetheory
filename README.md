@@ -2,13 +2,11 @@
 
 Engineer first. I build software, AI agents, and the systems they run on. Stacks come and go. Experience is what I bring to a team.
 
-Remote, US. Pacific and Mountain time zones. Open to 3 to 6 month contracts or exceptional senior and lead engineering roles.
+Remote, US. Pacific and Mountain time zones. Open to 3 to 6 month contracts or an exceptional senior role.
 
 ## What I build
 
-- **The Automateer.** Laravel and agentic automation work built around small, reliable systems that help teams ship.
 - **SpecReady.** Paste a messy ticket and get a structured, agent-ready IntentSpec in Markdown and JSON. Free beta at [jordanpartridge.us/specready](https://jordanpartridge.us/specready).
-- **OmaSpec.** Rust Omarchy plugin that turns a loose idea into a short spec from a desktop hotkey.
 - **Agent tooling and Omarchy plugins.** Deterministic context routing, concurrent tool execution, container runners, and Linux bar widgets built for daily use.
 - **API clients for Laravel.** Tested, documented Saloon-based clients for GitHub and Packagist.
 
@@ -30,7 +28,7 @@ PHP, Laravel, Laravel Zero, Livewire, Filament, Saloon, Pest, PHPStan. Go, Rust,
 
 ## Background
 
-I've led engineering teams and still ship hands-on. I step into existing codebases, keep architecture practical, and lead teams or projects when it's needed.
+I've managed engineering teams. I prefer building, and I can lead when it's needed.
 
 ## Links
 
